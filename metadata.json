@@ -1,0 +1,5 @@
+{
+  "name": "DevPal: AI Repo Analyst",
+  "description": "An advanced AI-powered tool to analyze GitHub repositories. It provides a chat interface for repo-related questions, generates coding rules and CI/CD workflows, and features a multi-agent system for robust analysis. All configurations and generation history are saved locally.",
+  "requestFramePermissions": []
+}
